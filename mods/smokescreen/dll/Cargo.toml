@@ -1,0 +1,13 @@
+[package]
+name = "dll-smokescreen"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "smokescreen"
+crate-type = ["cdylib"]
+
+[dependencies]
+il2.workspace = true
+smokescreen = { path = ".." }
