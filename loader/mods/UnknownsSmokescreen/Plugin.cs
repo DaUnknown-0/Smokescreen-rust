@@ -15,7 +15,7 @@ public enum ActivationMode { StreamerMode, Always, Off }
 [BepInProcess("Among Us.exe")]
 public class SmokescreenPlugin : TorRust.RustPlugin
 {
-    public const string Guid = "com.daunknown.smokescreen", Name = "Unknown's Smokescreen", Version = "1.1.0";
+    public const string Guid = "com.daunknown.smokescreen", Name = "Unknown's Smokescreen", Version = "2.0.0";
     private static ConfigEntry<ActivationMode> activation;
     private static ConfigFile file;
 
